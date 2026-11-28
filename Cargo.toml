@@ -1,0 +1,12 @@
+[package]
+name = "envguard"
+version = "0.1.0"
+edition = "2024"
+description = "Fast .env linter and validator that compares .env against .env.example"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+clap = { version = "4", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
